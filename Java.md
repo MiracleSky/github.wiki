@@ -15,3 +15,15 @@ https://yusuke.blog/2022/04/03/3249
 また、build.gradle で gitの情報も表示するようにしているが、git未使用の場合はこの部分を削除すれば問題なく動作する。
 
 あくまで jar 内のclassの情報を参照しているので、開発環境では確認出来ない。（取得処理の結果がnullになる）
+
+# イディオム
+
+## for文
+```java
+for (int i = 0; i < list.size(); i++) {
+  System.out.println(list.get(i));
+}
+```
+`void main() {`
+
+``
