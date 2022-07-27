@@ -20,6 +20,8 @@ rootの設定なんかもあるが、デフォルト設定でインストール�
 OSインストール直後は普通に操作は出来るものの yum が使えない。
 サブスクリプション（個人利用は1年間使用可能＆更新可能）の登録が必要なため、以下の手順で登録する。
 
-`
-a
-`
+1. yum update でエラーが出ることを確認する
+2. subscription-manager registerでユーザー名とパスワードを聞かれるので、RedHatの公式に登録したユーザー/パスワードで登録する
+3. subscription-manager attach --pool 2c94ee3d823c129f01*************
+でアタッチ。プールのIDは公式にログインして、[サブスクリプション](https://access.redhat.com/management/subscriptions) のページで確認する。
+ググると subscription-manager list で出てくる…とあるが、「Red Hat Developer Subscription for Individuals」サブスクリプションを使いたいので公式から持ってくる。
