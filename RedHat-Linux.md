@@ -44,14 +44,14 @@ curl http://localhost | head
 というか、仮想環境に建てたApacheにアクセスしたいのでファイヤーウォールを止める。
 
 1. ファイヤーウォールの状態を確認  
-systemctl status firewalld  
-> Active: active (running)
+> systemctl status firewalld  
+Active: active (running)  
 実行されている。
 2. 停止コマンド  
-systemctl stop firewalld
+> systemctl stop firewalld
 3. ファイヤーウォールの状態を確認  
-systemctl status firewalld  
-> Active: inactive (dead)
+> systemctl status firewalld  
+Active: inactive (dead)  
 停止されていることを確認。
 
 この状態であれば http://[ip] で外部からアクセスできることが確認できる。
