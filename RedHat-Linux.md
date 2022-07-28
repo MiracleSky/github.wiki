@@ -45,12 +45,16 @@ curl http://localhost | head
 
 1. ファイヤーウォールの状態を確認  
 systemctl status firewalld  
-Active: active (running)
+> Active: active (running)
+実行されている。
 2. 停止コマンド  
 systemctl stop firewalld
-3. ファイヤーウォールの状態を確認
-systemctl status firewalld
-Active: inactive (dead)
+3. ファイヤーウォールの状態を確認  
+systemctl status firewalld  
+> Active: inactive (dead)
+停止されていることを確認。
+
+この状態であれば http://[ip] で外部からアクセスできることが確認できる。
 
 ## Linuxの基本操作
 
