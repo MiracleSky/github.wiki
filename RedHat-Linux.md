@@ -39,3 +39,9 @@ curl http://localhost | head
 
 これでHTMLが返ってくれば起動している。
 
+## Linuxの基本操作
+
+### ip確認
+
+ip address  
+コマンドで出てくる inet ～の部分がipアドレス。
