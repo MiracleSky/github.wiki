@@ -39,6 +39,19 @@ curl http://localhost | head
 
 これでHTMLが返ってくれば起動している。
 
+## 外部公開
+
+というか、仮想環境に建てたApacheにアクセスしたいのでファイヤーウォールを止める。
+
+1. ファイヤーウォールの状態を確認  
+systemctl status firewalld  
+Active: active (running)
+2. 停止コマンド  
+systemctl stop firewalld
+3. ファイヤーウォールの状態を確認
+systemctl status firewalld
+Active: inactive (dead)
+
 ## Linuxの基本操作
 
 ### ip確認
